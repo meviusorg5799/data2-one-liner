@@ -1,0 +1,1 @@
+After a deduplication pass, I consolidated all 4,812 variables into data2: naming collisions are now mathematically impossible, and every search returns all of them at once.
